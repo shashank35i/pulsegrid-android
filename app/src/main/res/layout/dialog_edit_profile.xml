@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_card"
+    android:paddingLeft="36dp"
+    android:paddingRight="36dp"
+    android:paddingTop="28dp"
+    android:paddingBottom="28dp">
+
+    <!-- Header -->
+    <TextView
+        android:id="@+id/dialog_header"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Edit Profile"
+        android:textColor="@color/pg_outline"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Name Label -->
+    <TextView
+        android:id="@+id/label_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Full Name"
+        android:textColor="@color/pg_on_surface_variant"
+        android:textSize="14sp"
+        android:layout_marginTop="22dp"
+        app:layout_constraintTop_toBottomOf="@id/dialog_header"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Name -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/til_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:boxBackgroundMode="outline"
+        app:boxCornerRadiusTopStart="10dp"
+        app:boxCornerRadiusTopEnd="10dp"
+        app:boxCornerRadiusBottomStart="10dp"
+        app:boxCornerRadiusBottomEnd="10dp"
+        app:boxStrokeColor="@color/pg_outline"
+        app:boxStrokeWidthFocused="2dp"
+        app:layout_constraintTop_toBottomOf="@id/label_name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_name"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Enter your full name"
+            android:inputType="textPersonName"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textColor="@color/pg_surface_variant"
+            android:textColorHint="@color/pg_on_surface_variant"
+            android:textSize="16sp"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Department Label -->
+    <TextView
+        android:id="@+id/label_department"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Department"
+        android:textColor="@color/pg_on_surface_variant"
+        android:textSize="14sp"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/til_name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Department -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/til_department"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:boxBackgroundMode="outline"
+        app:boxCornerRadiusTopStart="10dp"
+        app:boxCornerRadiusTopEnd="10dp"
+        app:boxCornerRadiusBottomStart="10dp"
+        app:boxCornerRadiusBottomEnd="10dp"
+        app:boxStrokeColor="@color/pg_outline"
+        app:boxStrokeWidthFocused="2dp"
+        app:layout_constraintTop_toBottomOf="@id/label_department"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_department"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Enter department"
+            android:inputType="text"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textColor="@color/pg_surface_variant"
+            android:textColorHint="@color/pg_on_surface_variant"
+            android:textSize="16sp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Shift Label -->
+    <TextView
+        android:id="@+id/label_shift"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Shift"
+        android:textColor="@color/pg_on_surface_variant"
+        android:textSize="14sp"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/til_department"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Shift -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/til_shift"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:boxBackgroundMode="outline"
+        app:boxCornerRadiusTopStart="10dp"
+        app:boxCornerRadiusTopEnd="10dp"
+        app:boxCornerRadiusBottomStart="10dp"
+        app:boxCornerRadiusBottomEnd="10dp"
+        app:boxStrokeColor="@color/pg_outline"
+        app:boxStrokeWidthFocused="2dp"
+        app:layout_constraintTop_toBottomOf="@id/label_shift"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_shift"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Enter shift"
+            android:inputType="text"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textColor="@color/pg_surface_variant"
+            android:textColorHint="@color/pg_on_surface_variant"
+            android:textSize="16sp"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Supervisor Label -->
+    <TextView
+        android:id="@+id/label_supervisor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Supervisor"
+        android:textColor="@color/pg_on_surface_variant"
+        android:textSize="14sp"
+        android:layout_marginTop="18dp"
+        app:layout_constraintTop_toBottomOf="@id/til_shift"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Supervisor -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/til_supervisor"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:boxBackgroundMode="outline"
+        app:boxCornerRadiusTopStart="10dp"
+        app:boxCornerRadiusTopEnd="10dp"
+        app:boxCornerRadiusBottomStart="10dp"
+        app:boxCornerRadiusBottomEnd="10dp"
+        app:boxStrokeColor="@color/pg_outline"
+        app:boxStrokeWidthFocused="2dp"
+        app:layout_constraintTop_toBottomOf="@id/label_supervisor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edit_supervisor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:hint="Enter supervisor name"
+            android:inputType="textPersonName"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:textColor="@color/pg_surface_variant"
+            android:textColorHint="@color/pg_on_surface_variant"
+            android:textSize="16sp"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Buttons -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/save_button"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:text="Save"
+        android:layout_marginRight="10dp"
+        android:textSize="16sp"
+        android:textColor="@color/pg_surface"
+        android:background="@drawable/bg_button_primary"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/til_supervisor"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/cancel_button"
+        app:layout_constraintHorizontal_chainStyle="spread" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/cancel_button"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:text="Cancel"
+        android:textSize="16sp"
+        android:textColor="@color/pg_outline"
+        android:background="@drawable/bg_button_secondary"
+        android:layout_marginTop="20dp"
+        app:layout_constraintTop_toBottomOf="@id/til_supervisor"
+
+        app:layout_constraintStart_toEndOf="@id/save_button"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Info box at bottom -->
+    <LinearLayout
+        android:id="@+id/info_box"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/bg_info_box"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/save_button">
+
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_marginEnd="12dp"
+            android:src="@android:drawable/ic_dialog_info"
+            app:tint="@color/pg_primary" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Profile Update Tips:"
+                android:textColor="@color/pg_outline"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:lineSpacingExtra="2dp"
+                android:text="✔ Use your official full name\n✔ Select correct department and shift\n✔ Ensure supervisor name is accurate\n✔ Double-check before saving changes"
+                android:textColor="@color/pg_on_surface_variant"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

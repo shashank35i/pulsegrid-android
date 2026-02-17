@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/pg_background">
+
+    <TextView
+        android:id="@+id/tvInvoiceTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Create Invoice"
+        android:textColor="@color/pg_on_surface"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/etInvoicePatientId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Patient ID"
+        android:inputType="text"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etInvoiceAmount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Amount (in ₹)"
+        android:inputType="numberDecimal"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etInvoiceNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Notes (optional)"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/btnInvoiceCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel"
+            android:textColor="@color/gray_light"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/btnInvoiceSave"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Save"
+            android:textStyle="bold"
+            android:textColor="@color/teal_600"
+            android:padding="10dp" />
+    </LinearLayout>
+</LinearLayout>

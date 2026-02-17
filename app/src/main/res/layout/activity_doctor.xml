@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pg_background">
+
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottom_nav"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/bottom_nav"
+        android:layout_width="0dp"
+        android:layout_height="72dp"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:gravity="center"
+        android:background="@android:color/transparent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:id="@+id/nav_home"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            >
+
+            <FrameLayout
+                android:id="@+id/frame_home"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_marginTop="6dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bottom_nav_selected_bg_dark"
+                android:padding="6dp">
+
+                <ImageView
+                    android:id="@+id/icon_home"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginBottom="8dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_dashboard"
+                    app:tint="@color/teal_600" />
+
+                <TextView
+                    android:id="@+id/text_home"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Home"
+                    android:textSize="10sp"
+                    android:textColor="@color/teal_600"
+                    android:gravity="center"
+                    android:layout_marginTop="36dp"/>
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_patients"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@drawable/nav_selector">
+
+            <FrameLayout
+                android:id="@+id/frame_patients"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_marginTop="6dp"
+                android:layout_gravity="center"
+                android:padding="6dp">
+
+                <ImageView
+                    android:id="@+id/icon_patients"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginBottom="8dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_patients"
+                    app:tint="@color/gray_light" />
+
+                <TextView
+                    android:id="@+id/text_patients"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Patients"
+                    android:textSize="10sp"
+                    android:textColor="@color/gray_light"
+                    android:gravity="center"
+                    android:layout_marginTop="36dp"/>
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_alerts"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@drawable/nav_selector">
+
+            <FrameLayout
+                android:id="@+id/frame_alerts"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_marginTop="6dp"
+                android:layout_gravity="center"
+                android:padding="6dp">
+
+                <ImageView
+                    android:id="@+id/icon_alerts"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginBottom="8dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_alerts"
+                    app:tint="@color/gray_light" />
+
+                <TextView
+                    android:id="@+id/text_alerts"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Alerts"
+                    android:textSize="10sp"
+                    android:textColor="@color/gray_light"
+                    android:gravity="center"
+                    android:layout_marginTop="36dp"/>
+            </FrameLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/nav_profile"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@drawable/nav_selector">
+
+            <FrameLayout
+                android:id="@+id/frame_profile"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_marginTop="6dp"
+                android:layout_gravity="center"
+                android:padding="6dp">
+
+                <ImageView
+                    android:id="@+id/icon_profile"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_marginBottom="8dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_profile"
+                    app:tint="@color/gray_light" />
+
+                <TextView
+                    android:id="@+id/text_profile"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Profile"
+                    android:textSize="10sp"
+                    android:textColor="@color/gray_light"
+                    android:gravity="center"
+                    android:layout_marginTop="36dp"/>
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

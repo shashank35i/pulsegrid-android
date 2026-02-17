@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnPendingRegs" type="id"/>
+    <item name="tvPendingName" type="id"/>
+    <item name="tvPendingId" type="id"/>
+    <item name="tvPendingPhone" type="id"/>
+    <item name="btnApprove" type="id"/>
+</resources>

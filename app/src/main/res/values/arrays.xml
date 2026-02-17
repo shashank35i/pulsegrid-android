@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="roles_array">
+        <item>Doctor</item>
+        <item>LabTechnician</item>
+    </string-array>
+
+
+        <string-array name="gender_options">
+            <item>Select gender</item>
+            <item>Male</item>
+            <item>Female</item>
+            <item>Other</item>
+        </string-array>
+    <string-array name="sort_options">
+        <item>Name (A-Z)</item>
+        <item>Name (Z-A)</item>
+        <item>Patient ID</item>
+        <item>Age (Low to High)</item>
+        <item>Age (High to Low)</item>
+    </string-array>
+</resources>

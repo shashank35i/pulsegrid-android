@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@color/pg_background">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Patient Onboarding"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/pg_on_surface" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Complete the steps below. You can skip any step."
+            android:textColor="@color/gray_light"
+            android:layout_marginTop="4dp" />
+
+        <!-- Step 1: Profile -->
+        <LinearLayout
+            android:id="@+id/stepProfile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp">
+
+            <EditText
+                android:id="@+id/etOnboardName"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_input_dark"
+                android:hint="Full name"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/gray_light" />
+
+            <EditText
+                android:id="@+id/etOnboardDob"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input_dark"
+                android:hint="Date of birth (YYYY-MM-DD)"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/gray_light" />
+
+            <EditText
+                android:id="@+id/etOnboardGender"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input_dark"
+                android:hint="Gender"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/gray_light" />
+
+            <EditText
+                android:id="@+id/etOnboardBlood"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input_dark"
+                android:hint="Blood group (optional)"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/gray_light" />
+
+            <EditText
+                android:id="@+id/etOnboardAddress"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input_dark"
+                android:hint="Address (optional)"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/gray_light" />
+        </LinearLayout>
+
+        <!-- Step 2: Intake -->
+        <LinearLayout
+            android:id="@+id/stepIntake"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/etOnboardAllergies"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:background="@drawable/bg_input_dark"
+                android:hint="Allergies"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/gray_light" />
+
+            <EditText
+                android:id="@+id/etOnboardMeds"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input_dark"
+                android:hint="Current medications"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/gray_light" />
+
+            <EditText
+                android:id="@+id/etOnboardConditions"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input_dark"
+                android:hint="Known conditions"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/gray_light" />
+
+            <EditText
+                android:id="@+id/etOnboardSurgeries"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input_dark"
+                android:hint="Surgeries / hospitalizations"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/gray_light" />
+
+            <EditText
+                android:id="@+id/etOnboardEmergency"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input_dark"
+                android:hint="Emergency contact (optional)"
+                android:paddingStart="10dp"
+                android:paddingEnd="10dp"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/gray_light" />
+        </LinearLayout>
+
+        <!-- Step 3: Uploads -->
+        <LinearLayout
+            android:id="@+id/stepUploads"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Upload prior reports or prescriptions (optional)"
+                android:textColor="@color/gray_light" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnPickUpload"
+                android:layout_width="match_parent"
+                android:layout_height="44dp"
+                android:layout_marginTop="10dp"
+                android:text="Select file"
+                android:textAllCaps="false"
+                android:textColor="@color/pg_on_primary"
+                android:backgroundTint="@color/teal_600"/>
+
+            <TextView
+                android:id="@+id/tvUploadCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 file(s) uploaded"
+                android:textColor="@color/gray_light"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+
+        <!-- Step 4: Preferences -->
+        <LinearLayout
+            android:id="@+id/stepPrefs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp"
+            android:visibility="gone">
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swNotifications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enable notifications"
+                android:textColor="@color/pg_on_surface" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swVoiceAssistant"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Enable voice assistant"
+                android:textColor="@color/pg_on_surface" />
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/progressOnboard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="12dp"
+            android:visibility="gone"
+            android:indeterminateTint="@color/brand_500" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="14dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBack"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:text="Back"
+                android:textAllCaps="false"
+                android:textColor="@color/pg_on_primary"
+                android:backgroundTint="@color/ink_600"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSkip"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="Skip"
+                android:textAllCaps="false"
+                android:textColor="@color/pg_on_primary"
+                android:backgroundTint="@color/ink_600"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnNext"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:text="Next"
+                android:textAllCaps="false"
+                android:textColor="@color/pg_on_primary"
+                android:backgroundTint="@color/teal_600"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

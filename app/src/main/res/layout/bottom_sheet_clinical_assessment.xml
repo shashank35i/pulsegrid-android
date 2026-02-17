@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_sheet_rounded"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_assess_header"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Clinical assessment"
+            android:textColor="@color/pg_on_surface"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_assess_meta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Patient • Case"
+            android:textColor="@color/gray_light"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="12dp" />
+
+        <!-- Chief complaint -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilChief"
+            style="@style/Widget.App.OutlinedField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Chief complaint">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etChief"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/pg_on_surface"
+                />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="10dp" />
+
+        <!-- History -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilHistory"
+            style="@style/Widget.App.OutlinedField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="History / notes">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minLines="3"
+                android:textColor="@color/pg_on_surface"
+                />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="10dp" />
+
+        <!-- Provisional diagnosis -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilProvDx"
+            style="@style/Widget.App.OutlinedField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Provisional diagnosis">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etProvDx"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/pg_on_surface"
+                />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="10dp" />
+
+        <!-- Vitals -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilVitals"
+            style="@style/Widget.App.OutlinedField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Vitals"
+            app:helperText="Optional">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etVitals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/pg_on_surface"
+                />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="10dp" />
+
+        <!-- Plan -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPlan"
+            style="@style/Widget.App.OutlinedField"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Plan"
+            app:helperText="Optional">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etPlan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minLines="2"
+                android:textColor="@color/pg_on_surface"
+                />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="14dp" />
+
+        <!-- Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAssessCancel"
+                style="@style/Widget.PulseGrid.Button.Outlined"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cancel" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="1dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAssessSave"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Save"
+                android:textColor="@color/pg_on_primary"
+                app:backgroundTint="@color/teal_600" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="6dp" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:padding="20dp"
+        android:background="@drawable/dialog_background"
+        android:clipToPadding="false"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:elevation="6dp">
+
+        <TextView
+            android:id="@+id/tv_patient_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Patient Name"
+            android:textSize="18sp"
+            android:fontFamily="sans-serif-medium"
+            android:textStyle="bold"
+            android:textColor="@color/pg_on_surface"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:letterSpacing="0.01"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/tv_timestamp"
+            app:layout_constraintHorizontal_chainStyle="packed" />
+
+        <TextView
+            android:id="@+id/tv_timestamp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Timestamp"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif"
+            android:textColor="@color/gray_light"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="2dp"
+            android:gravity="end"
+            app:layout_constraintBaseline_toBaselineOf="@id/tv_patient_name"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_patient_id"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="ID: PXXX"
+            android:textSize="13sp"
+            android:fontFamily="sans-serif"
+            android:textColor="@color/gray_light"
+            android:layout_marginTop="8dp"
+            android:letterSpacing="0.01"
+            app:layout_constraintTop_toBottomOf="@id/tv_patient_name"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_alert_status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Status: ACTIVE"
+            android:textSize="12sp"
+            android:textColor="@color/gray_light"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/tv_patient_id"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_alert_meta"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="12sp"
+            android:textColor="@color/pg_on_surface_variant"
+            android:layout_marginTop="4dp"
+            android:visibility="gone"
+            app:layout_constraintTop_toBottomOf="@id/tv_alert_status"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <View
+            android:id="@+id/divider_predicted_section"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_marginTop="6dp"
+            android:alpha="0.12"
+            android:background="@android:color/white"
+            app:layout_constraintTop_toBottomOf="@id/tv_alert_meta"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_predicted_risk"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp"
+            app:cardElevation="6dp"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/card_bg_dark"
+            app:layout_constraintTop_toBottomOf="@+id/tv_patient_id"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:id="@+id/predicted_risk_card_content"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/tv_predicted_risk_summary_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Predicted risk summary"
+                    android:textSize="14sp"
+                    android:textColor="@color/pg_on_surface"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.01"
+                    android:paddingBottom="4dp"/>
+
+                <TextView
+                    android:id="@+id/tv_predicted_risk_supporting"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Trend insights powered by AI"
+                    android:textSize="12sp"
+                    android:textColor="@color/pg_on_surface_variant"
+                    android:letterSpacing="0.02"
+                    android:paddingBottom="8dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_predicted_risk_details_card"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="View predicted risk"
+                    android:textSize="13sp"
+                    android:textAllCaps="false"
+                    android:fontFamily="sans-serif-medium"
+                    android:backgroundTint="@color/teal_600"
+                    android:textColor="@color/pg_on_secondary"
+                    app:cornerRadius="10dp"
+                    android:visibility="gone"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_critical_results"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:overScrollMode="never"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="12dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:clipToPadding="false"
+            android:nestedScrollingEnabled="false"
+            android:scrollbars="vertical"
+            app:layout_constraintTop_toBottomOf="@id/card_predicted_risk"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_create_prescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Create Prescription"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/pg_on_primary"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            app:cornerRadius="14dp"
+            app:layout_constraintTop_toBottomOf="@id/rv_critical_results"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_acknowledge_alert"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Acknowledge Alert"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/pg_on_primary"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            app:cornerRadius="14dp"
+            app:backgroundTint="@color/teal_600"
+            app:layout_constraintTop_toBottomOf="@id/btn_create_prescription"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_resolve_alert"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Mark Resolved"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/pg_on_primary"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="4dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            app:cornerRadius="14dp"
+            app:backgroundTint="@color/teal_600"
+            app:layout_constraintTop_toBottomOf="@id/btn_acknowledge_alert"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_close"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Close"
+            android:textSize="14sp"
+            android:textAllCaps="false"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="@color/pg_on_primary"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="4dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            app:cornerRadius="14dp"
+            app:layout_constraintTop_toBottomOf="@+id/btn_resolve_alert"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

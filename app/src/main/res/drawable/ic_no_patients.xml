@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Soft shadow circle -->
+    <path
+        android:fillColor="#0D000000"
+        android:pathData="M60,8
+                          A52,52 0 1,1 59.999,8Z"
+        android:alpha="0.08"/>
+
+    <!-- Main circle background -->
+
+
+    <!-- Inner soft ring for depth -->
+
+    <!-- Person head -->
+    <path
+        android:fillColor="#E6F2F5"
+    android:pathData="M60,38
+    A10,10 0 1,1 59.999,38Z" />
+
+    <!-- Person shoulders / torso (rounded) -->
+    <path
+        android:fillColor="#E6F2F5"
+        android:pathData="M40,82
+                          C40,70 50,62 60,62
+                          C70,62 80,70 80,82
+                          C80,86 76,90 60,90
+                          C44,90 40,86 40,82 Z" />
+
+    <!-- Accent heart badge (bottom-right) -->
+    <group
+        android:translateX="72"
+        android:translateY="72">
+        <!-- white circle backing for badge -->
+
+        <path
+            android:fillColor="#06B6D4"
+        android:pathData="M7.2,4.6
+        C6.6,3.9 5.7,3.5 4.7,3.5
+        C3.0,3.5 1.7,4.9 1.7,6.6
+        C1.7,8.6 3.1,9.5 6.0,11.6
+        L7.2,12.6
+        L8.4,11.6
+        C11.3,9.5 12.7,8.6 12.7,6.6
+        C12.7,4.9 11.4,3.5 9.7,3.5
+        C8.7,3.5 7.8,3.9 7.2,4.6 Z"/>
+    </group>
+
+</vector>

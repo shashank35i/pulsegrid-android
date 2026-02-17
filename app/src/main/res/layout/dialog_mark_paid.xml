@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/pg_background">
+
+    <TextView
+        android:id="@+id/tvMarkPaidTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mark Invoice Paid"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="@color/pg_on_surface" />
+
+    <Spinner
+        android:id="@+id/spPayMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_input_dark"
+        android:padding="10dp"
+        android:popupBackground="@color/dark_bg"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark" />
+
+    <EditText
+        android:id="@+id/etPayRef"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Reference Id (optional)"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etPayNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Notes (optional)"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/btnPayCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel"
+            android:textColor="@color/gray_light"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/btnPaySave"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Save"
+            android:textStyle="bold"
+            android:textColor="@color/teal_600"
+            android:padding="10dp" />
+    </LinearLayout>
+</LinearLayout>

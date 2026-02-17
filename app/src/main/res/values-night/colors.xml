@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pg_primary">#7AA2FF</color>
+    <color name="pg_on_primary">#0B1E4A</color>
+    <color name="pg_primary_container">#1B2A5B</color>
+    <color name="pg_on_primary_container">#DBEAFE</color>
+
+    <color name="pg_secondary">#6EE7B7</color>
+    <color name="pg_on_secondary">#064E3B</color>
+    <color name="pg_secondary_container">#0F3D2F</color>
+    <color name="pg_on_secondary_container">#D1FAE5</color>
+
+    <color name="pg_tertiary">#FBBF24</color>
+    <color name="pg_on_tertiary">#3A2500</color>
+    <color name="pg_tertiary_container">#3A2A06</color>
+    <color name="pg_on_tertiary_container">#FEF3C7</color>
+
+    <color name="pg_background">#0B0F14</color>
+    <color name="pg_surface">#121821</color>
+    <color name="pg_surface_variant">#1A2430</color>
+    <color name="pg_on_surface">#E5E7EB</color>
+    <color name="pg_on_surface_variant">#9CA3AF</color>
+    <color name="pg_outline">#2B3645</color>
+
+    <color name="pg_error">#F87171</color>
+    <color name="pg_on_error">#3A0A0A</color>
+    <color name="pg_success">#34D399</color>
+    <color name="pg_warning">#FBBF24</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Legacy aliases -->
+    <color name="purple_200">@color/pg_primary_container</color>
+    <color name="purple_500">@color/pg_primary</color>
+    <color name="purple_700">@color/pg_primary_container</color>
+    <color name="teal_200">@color/pg_secondary_container</color>
+    <color name="teal_700">@color/pg_secondary</color>
+    <color name="brand_500">@color/pg_primary</color>
+    <color name="brand_700">@color/pg_primary</color>
+    <color name="primary">@color/pg_primary</color>
+    <color name="teal_600">@color/pg_secondary</color>
+    <color name="teal_500">@color/pg_secondary</color>
+    <color name="teal_300">@color/pg_secondary_container</color>
+    <color name="ink_50">@color/pg_background</color>
+    <color name="ink_100">@color/pg_surface_variant</color>
+    <color name="ink_200">@color/pg_outline</color>
+    <color name="ink_300">@color/pg_outline</color>
+    <color name="ink_400">@color/pg_on_surface_variant</color>
+    <color name="ink_500">@color/pg_on_surface_variant</color>
+    <color name="ink_600">@color/pg_on_surface_variant</color>
+    <color name="ink_700">@color/pg_on_surface</color>
+    <color name="ink_800">@color/pg_on_surface</color>
+    <color name="ink_900">@color/pg_on_surface</color>
+    <color name="gray_700">@color/pg_on_surface_variant</color>
+    <color name="gray_light">@color/pg_on_surface_variant</color>
+    <color name="divider_gray">@color/pg_outline</color>
+    <color name="now">@color/pg_on_surface</color>
+    <color name="chip_bg_dark">@color/pg_surface_variant</color>
+    <color name="chip_stroke_dark">@color/pg_outline</color>
+    <color name="dark_bg">@color/pg_background</color>
+    <color name="card_bg_dark">@color/pg_surface</color>
+    <color name="nav_pressed">@color/pg_surface_variant</color>
+    <color name="notification_white">@color/white</color>
+    <color name="surface_variant">@color/pg_surface_variant</color>
+    <color name="border_dark">@color/pg_outline</color>
+    <color name="outline_default">@color/pg_outline</color>
+    <color name="ok">@color/pg_success</color>
+    <color name="warning">@color/pg_warning</color>
+    <color name="warning_yellow">@color/pg_warning</color>
+    <color name="critical">@color/pg_error</color>
+    <color name="accent">@color/pg_primary</color>
+    <color name="primarySoft">@color/pg_primary_container</color>
+    <color name="blue">@color/pg_primary</color>
+    <color name="green">@color/pg_secondary</color>
+    <color name="avatar_teal">@color/pg_secondary</color>
+    <color name="urgent">@color/pg_error</color>
+    <color name="orange">@color/pg_warning</color>
+    <color name="blue_500">@color/pg_primary</color>
+    <color name="green_500">@color/pg_secondary</color>
+    <color name="nav_selected">@color/pg_surface_variant</color>
+    <color name="teal_900">@color/pg_background</color>
+    <color name="bg">@color/pg_background</color>
+    <color name="surface">@color/pg_surface</color>
+    <color name="border">@color/pg_outline</color>
+    <color name="textPrimary">@color/pg_on_surface</color>
+    <color name="textSecondary">@color/pg_on_surface_variant</color>
+    <color name="red_700">@color/pg_error</color>
+    <color name="red_600">@color/pg_error</color>
+    <color name="green_600">@color/pg_success</color>
+    <color name="blue_600">@color/pg_primary</color>
+    <color name="bg_light">@color/pg_surface</color>
+    <color name="card_stroke">@color/pg_outline</color>
+    <color name="bg_alert_banner_dark">@color/pg_surface_variant</color>
+    <color name="bg_ai_sheet_dark">@color/pg_surface_variant</color>
+</resources>

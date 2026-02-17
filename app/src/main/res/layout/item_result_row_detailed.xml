@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvResultName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Test"
+            android:textColor="@color/pg_on_surface"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvResultValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="123"
+            android:textColor="@color/pg_on_surface"
+            android:textSize="13sp"
+            android:paddingStart="6dp" />
+
+        <TextView
+            android:id="@+id/tvResultUnit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="mg/dL"
+            android:textColor="@color/gray_light"
+            android:textSize="11sp"
+            android:paddingStart="6dp" />
+
+        <TextView
+            android:id="@+id/tvResultRange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="70-110"
+            android:textColor="@color/gray_light"
+            android:textSize="11sp"
+            android:paddingStart="10dp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvResultComment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Comment"
+        android:textColor="@color/gray_light"
+        android:textSize="11sp"
+        android:paddingTop="2dp"
+        android:visibility="gone" />
+
+</LinearLayout>

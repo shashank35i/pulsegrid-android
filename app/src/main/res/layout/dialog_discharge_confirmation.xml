@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:gravity="center" android:orientation="vertical" android:background="@drawable/bg_icon_box_dark" android:padding="24dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <ImageView android:layout_width="72dp" android:layout_height="72dp" android:layout_marginBottom="16dp" android:src="@drawable/ic_warning_triangle" android:contentDescription="Discharge Warning" app:tint="@color/urgent"/>
+    <TextView android:textSize="20sp" android:textStyle="bold" android:textColor="@color/pg_on_surface" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:text="Discharge Patient"/>
+    <TextView android:textSize="16sp" android:textColor="@color/pg_on_surface_variant" android:gravity="center" android:id="@+id/tv_discharge_message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:text="Are you sure you want to discharge this patient? This action cannot be undone." android:lineSpacingExtra="2dp"/>
+
+    <EditText
+        android:id="@+id/et_discharge_summary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Discharge summary (optional)"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"/>
+    <LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButton android:textColor="@color/bg_light" android:id="@+id/btn_cancel_discharge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cancel" android:layout_marginEnd="12dp"/>
+        <com.google.android.material.button.MaterialButton android:textColor="@color/pg_on_error" android:id="@+id/btn_confirm_discharge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Discharge" app:backgroundTint="@color/urgent" app:icon="@drawable/ic_person_remove" app:iconPadding="8dp" app:iconTint="@color/pg_on_error"/>
+    </LinearLayout>
+</LinearLayout>

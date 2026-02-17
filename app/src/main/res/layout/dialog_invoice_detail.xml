@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/pg_background">
+
+    <TextView
+        android:id="@+id/tvInvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Invoice Details"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="@color/pg_on_surface"/>
+
+    <TextView
+        android:id="@+id/tvInvId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/gray_light"
+        android:textSize="13sp"
+        android:layout_marginTop="6dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/ink_600" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="12dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Amount" android:textColor="@color/gray_light" android:textSize="12sp"/>
+        <TextView android:id="@+id/tvInvAmount" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/pg_on_surface" android:textSize="14sp" android:layout_marginBottom="6dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Status" android:textColor="@color/gray_light" android:textSize="12sp"/>
+        <TextView android:id="@+id/tvInvStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/pg_on_surface" android:textSize="14sp" android:layout_marginBottom="6dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Mode" android:textColor="@color/gray_light" android:textSize="12sp"/>
+        <TextView android:id="@+id/tvInvMode" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/pg_on_surface" android:textSize="14sp" android:layout_marginBottom="6dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Order Id" android:textColor="@color/gray_light" android:textSize="12sp" android:visibility="gone"/>
+        <TextView android:id="@+id/tvInvOrderId" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/pg_on_surface" android:textSize="14sp" android:layout_marginBottom="6dp" android:visibility="gone"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Payment Id (UTR)" android:textColor="@color/gray_light" android:textSize="12sp"/>
+        <TextView android:id="@+id/tvInvPaymentId" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/pg_on_surface" android:textSize="14sp" android:layout_marginBottom="6dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Signature" android:textColor="@color/gray_light" android:textSize="12sp" android:visibility="gone"/>
+        <TextView android:id="@+id/tvInvSignature" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/pg_on_surface" android:textSize="14sp" android:visibility="gone" android:layout_marginBottom="6dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Notes" android:textColor="@color/gray_light" android:textSize="12sp"/>
+        <TextView android:id="@+id/tvInvNotes" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/pg_on_surface" android:textSize="14sp" android:layout_marginBottom="6dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Created" android:textColor="@color/gray_light" android:textSize="12sp"/>
+        <TextView android:id="@+id/tvInvCreatedAt" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/pg_on_surface" android:textSize="14sp" android:layout_marginBottom="6dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Paid At" android:textColor="@color/gray_light" android:textSize="12sp"/>
+        <TextView android:id="@+id/tvInvPaidAt" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/pg_on_surface" android:textSize="14sp" android:layout_marginBottom="6dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="14dp">
+
+        <TextView
+            android:id="@+id/btnInvDownload"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Download"
+            android:textColor="@color/gray_light"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/btnInvShare"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Share"
+            android:textStyle="bold"
+            android:textColor="@color/teal_600"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/btnInvPay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pay"
+            android:textStyle="bold"
+            android:textColor="@color/teal_600"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/btnInvClose"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Close"
+            android:textColor="@color/gray_light"
+            android:padding="10dp" />
+    </LinearLayout>
+
+</LinearLayout>

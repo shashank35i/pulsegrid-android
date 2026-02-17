@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "655804174689",
+    "firebase_url": "https://docapp-c6953-default-rtdb.firebaseio.com",
+    "project_id": "docapp-c6953",
+    "storage_bucket": "docapp-c6953.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655804174689:android:7dbd13ff089ee56f27f520",
+        "android_client_info": {
+          "package_name": "com.pulsegrid.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "REPLACE_WITH_YOUR_FIREBASE_API_KEY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

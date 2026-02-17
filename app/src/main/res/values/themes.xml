@@ -1,0 +1,110 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.PulseGrid" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pg_primary</item>
+        <item name="colorOnPrimary">@color/pg_on_primary</item>
+        <item name="colorPrimaryContainer">@color/pg_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/pg_on_primary_container</item>
+
+        <item name="colorSecondary">@color/pg_secondary</item>
+        <item name="colorOnSecondary">@color/pg_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/pg_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/pg_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/pg_tertiary</item>
+        <item name="colorOnTertiary">@color/pg_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/pg_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/pg_on_tertiary_container</item>
+
+        <item name="colorBackground">@color/pg_background</item>
+        <item name="colorSurface">@color/pg_surface</item>
+        <item name="colorSurfaceVariant">@color/pg_surface_variant</item>
+        <item name="colorOnSurface">@color/pg_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/pg_on_surface_variant</item>
+        <item name="colorOutline">@color/pg_outline</item>
+
+        <item name="colorError">@color/pg_error</item>
+        <item name="colorOnError">@color/pg_on_error</item>
+
+        <item name="android:statusBarColor">@color/pg_background</item>
+        <item name="android:navigationBarColor">@color/pg_background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/Shape.PulseGrid.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.PulseGrid.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.PulseGrid.Large</item>
+
+        <item name="materialButtonStyle">@style/Widget.PulseGrid.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.PulseGrid.Card</item>
+        <item name="buttonStyle">@style/Widget.PulseGrid.Button</item>
+        <item name="textInputStyle">@style/Widget.PulseGrid.TextInput</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.PulseGrid.BottomSheet</item>
+    </style>
+
+    <style name="Theme.PulseGrid.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowSplashScreenBackground">@color/pg_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/pg_primary_container</item>
+        <item name="postSplashScreenTheme">@style/Theme.PulseGrid</item>
+    </style>
+
+    <style name="ThemeOverlay.PulseGrid.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+
+    <style name="Shape.PulseGrid.Small" parent="">
+        <item name="cornerSize">10dp</item>
+    </style>
+    <style name="Shape.PulseGrid.Medium" parent="">
+        <item name="cornerSize">14dp</item>
+    </style>
+    <style name="Shape.PulseGrid.Large" parent="">
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <style name="Widget.PulseGrid.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/pg_surface</item>
+        <item name="titleTextColor">@color/pg_on_surface</item>
+        <item name="subtitleTextColor">@color/pg_on_surface_variant</item>
+    </style>
+
+    <style name="Widget.PulseGrid.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="backgroundTint">@color/pg_primary</item>
+        <item name="android:textColor">@color/pg_on_primary</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Widget.PulseGrid.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="strokeColor">@color/pg_outline</item>
+        <item name="android:textColor">@color/pg_on_surface</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Widget.PulseGrid.Card" parent="Widget.Material3.CardView">
+        <item name="cardBackgroundColor">@color/pg_surface</item>
+        <item name="strokeColor">@color/pg_outline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="shapeAppearance">@style/Shape.PulseGrid.Medium</item>
+    </style>
+
+    <style name="Widget.PulseGrid.Chip" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/pg_surface_variant</item>
+        <item name="chipStrokeColor">@color/pg_outline</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/pg_on_surface</item>
+    </style>
+
+    <style name="Widget.PulseGrid.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/pg_outline</item>
+        <item name="boxBackgroundColor">@color/pg_surface</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="hintTextColor">@color/pg_on_surface_variant</item>
+    </style>
+</resources>

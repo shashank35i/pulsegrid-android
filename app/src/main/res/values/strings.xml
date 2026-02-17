@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">PulseGrid</string>
+    <string name="app_tagline">Connected care, coordinated in one grid.</string>
+    <string name="patient_profile" />
+    <string name="critical_notifications" />
+    <string name="close" />
+    <string name="no_patients_image_desc" />
+    <string name="search" />
+    <string name="add" />
+    <string name="back">Back</string>
+    <string name="prescription">Prescription</string>
+    <string name="speciality_general_physician">General Physician</string>
+    <string name="clinic_placeholder">Clinic details</string>
+    <string name="medical_registration_number_unknown">Medical registration number not available</string>
+    <string name="patient">Patient</string>
+    <string name="date_unknown">Date not available</string>
+    <string name="patient_meta_placeholder">Age, Gender, Location</string>
+    <string name="prescription_id_unknown">Prescription Id: --</string>
+    <string name="provisional_diagnosis">Provisional diagnosis</string>
+    <string name="consultation_summary_unavailable">Not available</string>
+    <string name="medicines">Medicines</string>
+    <string name="hash_col">#</string>
+    <string name="name_col">Name</string>
+    <string name="instruction_col">Instruction</string>
+    <string name="view_full_prescription">View Full Prescription</string>
+    <string name="doctors_notes">Doctors Notes</string>
+    <string name="signature">Signature</string>
+    <string name="general_advice_notes">General advice notes</string>
+    <string name="isolate_yourself">Isolate yourself if advised</string>
+    <string name="monitor_oxygen">Monitor oxygen if advised</string>
+    <string name="consult_covid_center">Consult a care center if needed</string>
+    <string name="follow_up_recommended">Follow-up recommended</string>
+    <string name="follow_up_default">Follow-up within 7 days</string>
+    <string name="download">Download</string>
+    <string name="share">Share</string>
+    <string name="go_to_home">Go to Home</string>
+</resources>

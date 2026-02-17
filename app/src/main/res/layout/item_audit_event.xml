@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="@drawable/bg_card_dark"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/tvAuditTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Title"
+        android:textStyle="bold"
+        android:textColor="@color/pg_on_surface"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/tvAuditMeta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Meta"
+        android:textColor="@color/gray_light"
+        android:textSize="12sp"
+        android:layout_marginTop="2dp" />
+
+    <TextView
+        android:id="@+id/tvAuditNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Notes"
+        android:textColor="@color/pg_on_surface"
+        android:textSize="13sp"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>

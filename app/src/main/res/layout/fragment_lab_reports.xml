@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/scroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pg_background"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Top bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Patient Report Entry"
+                android:textColor="@color/pg_on_surface"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:paddingStart="12dp"/>
+        </LinearLayout>
+
+        <!-- Search and Sort -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:weightSum="3">
+            <EditText
+                android:id="@+id/search_bar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="2"
+                android:drawableStart="@drawable/ic_search"
+                android:drawableTint="@color/ink_400"
+                android:drawablePadding="3dp"
+                android:hint="Search by name or ID"
+                android:textColor="@color/pg_on_surface"
+                android:textColorHint="@color/pg_on_surface_variant"
+                android:background="@drawable/bg_card_dark"
+                android:padding="13dp"
+                android:textSize="14sp"/>
+            <Spinner
+                android:id="@+id/sort_spinner"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_card_dark"
+                android:padding="12dp"/>
+        </LinearLayout>
+
+        <!-- Section header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose Patient"
+            android:textColor="@color/pg_on_surface"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="15dp"
+            android:layout_marginTop="12dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select a patient to enter lab results"
+            android:textColor="@color/pg_on_surface_variant"
+            android:textSize="12sp"
+            android:layout_marginStart="15dp"
+            android:layout_marginEnd="15dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- ProgressBar for loading -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- RecyclerView for patients -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewLabtechpatients"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:nestedScrollingEnabled="false"
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/tvEmptyInbox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No lab orders yet. When doctors assign tests, they will appear here."
+            android:textColor="@color/gray_light"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:padding="16dp"
+            android:visibility="gone"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

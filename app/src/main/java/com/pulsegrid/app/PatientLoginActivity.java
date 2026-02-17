@@ -1,0 +1,18 @@
+package com.pulsegrid.app;
+
+import android.content.Intent;
+import android.os.Bundle;
+
+import androidx.appcompat.app.AppCompatActivity;
+
+public class PatientLoginActivity extends AppCompatActivity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        Intent intent = new Intent(this, LoginActivity.class);
+        intent.putExtra("startTab", "patient");
+        startActivity(intent);
+        finish();
+    }
+}

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/card_bg_dark"
+        app:strokeColor="@color/ink_400"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:id="@+id/tvRxPatient"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Patient"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="@color/pg_on_surface" />
+
+            <TextView
+                android:id="@+id/tvRxPatientMeta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ID: --"
+                android:textSize="13sp"
+                android:textColor="@color/gray_light"
+                android:layout_marginTop="4dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:background="@color/ink_400" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Provisional diagnosis"
+                style="@style/Widget.PulseGrid.TextInput"
+                app:boxStrokeColor="@color/ink_400"
+                app:boxBackgroundColor="@color/card_bg_dark">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etRxDiagnosis"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minLines="2"
+                    android:inputType="textMultiLine"
+                    android:textColor="@color/pg_on_surface"
+                    android:textColorHint="@color/pg_on_surface_variant" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="Medicines (one per line: Name - Instruction)"
+                style="@style/Widget.PulseGrid.TextInput"
+                app:boxStrokeColor="@color/ink_400"
+                app:boxBackgroundColor="@color/card_bg_dark">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etRxMeds"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minLines="4"
+                    android:inputType="textMultiLine"
+                    android:textColor="@color/pg_on_surface"
+                    android:textColorHint="@color/pg_on_surface_variant" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="Doctor's notes"
+                style="@style/Widget.PulseGrid.TextInput"
+                app:boxStrokeColor="@color/ink_400"
+                app:boxBackgroundColor="@color/card_bg_dark">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etRxNotes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minLines="3"
+                    android:inputType="textMultiLine"
+                    android:textColor="@color/pg_on_surface"
+                    android:textColorHint="@color/pg_on_surface_variant" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:hint="Follow up (optional)"
+                style="@style/Widget.PulseGrid.TextInput"
+                app:boxStrokeColor="@color/ink_400"
+                app:boxBackgroundColor="@color/card_bg_dark">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etRxFollow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:textColor="@color/pg_on_surface"
+                    android:textColorHint="@color/pg_on_surface_variant" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</ScrollView>

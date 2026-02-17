@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/pg_background">
+
+    <TextView
+        android:id="@+id/tvBottomTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Patient"
+        android:textColor="@color/pg_on_surface"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/etPatientId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Patient ID"
+        android:inputType="number"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etFullName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Full name"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etAge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Age"
+        android:inputType="number"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etGender"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Gender (M/F/O)"
+        android:inputType="textCapWords"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etDob"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Date of birth (yyyy-MM-dd)"
+        android:inputType="date"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etBloodGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Blood group (optional)"
+        android:inputType="textCapCharacters"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Address (optional)"
+        android:inputType="textMultiLine"
+        android:minLines="2"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Phone"
+        android:inputType="phone"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etInitialInvoice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Initial invoice amount (optional)"
+        android:inputType="numberDecimal"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <EditText
+        android:id="@+id/etNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:hint="Notes (optional)"
+        android:background="@drawable/bg_input_dark"
+        android:textColor="@color/pg_on_surface"
+        android:textColorHint="@color/pg_on_surface_variant"
+        android:padding="12dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/btnCancel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cancel"
+            android:textColor="@color/gray_light"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/btnSave"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Save"
+            android:textStyle="bold"
+            android:textColor="@color/teal_600"
+            android:padding="10dp" />
+    </LinearLayout>
+</LinearLayout>

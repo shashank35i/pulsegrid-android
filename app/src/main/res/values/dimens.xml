@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- outer margins -->
+    <dimen name="item_margin_horizontal">12dp</dimen>
+    <dimen name="item_margin_vertical">8dp</dimen>
+
+    <!-- inner paddings -->
+    <dimen name="item_padding_horizontal">12dp</dimen>
+    <dimen name="item_padding_vertical">12dp</dimen>
+
+    <!-- avatar / accent -->
+    <dimen name="avatar_size">64dp</dimen>
+    <dimen name="accent_width">4dp</dimen>
+
+    <!-- spacing scale -->
+    <dimen name="spacing_xsmall">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">12dp</dimen>
+
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="card_corner">8dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+
+    <!-- button paddings -->
+    <dimen name="btn_padding_horizontal">12dp</dimen>
+    <dimen name="btn_drawable_padding">8dp</dimen>
+</resources>

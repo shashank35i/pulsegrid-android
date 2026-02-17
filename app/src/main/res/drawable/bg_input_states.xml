@@ -1,0 +1,8 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Critical -->
+    <item android:drawable="@drawable/bg_input_red" android:state_selected="true"/>
+    <!-- Warning -->
+    <item android:drawable="@drawable/bg_input_yellow" android:state_activated="true"/>
+    <!-- Normal -->
+    <item android:drawable="@drawable/bg_input_normal"/>
+</selector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_patient_home"
+        android:icon="@drawable/ic_home_patient"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_patient_history"
+        android:icon="@drawable/ic_history_patient"
+        android:title="History" />
+    <item
+        android:id="@+id/nav_patient_risk"
+        android:icon="@drawable/ic_risk_patient"
+        android:title="Risk" />
+    <item
+        android:id="@+id/nav_patient_profile"
+        android:icon="@drawable/ic_profile_patient"
+        android:title="Profile" />
+</menu>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base surface gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="@color/pg_surface"
+                android:centerColor="@color/pg_surface_variant"
+                android:endColor="@color/pg_surface"
+                android:angle="135" />
+        </shape>
+    </item>
+    <!-- Soft brand glow from top -->
+    <item android:gravity="top">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#332563EB"
+                android:centerColor="#1A10B981"
+                android:endColor="#00000000"
+                android:angle="90" />
+        </shape>
+    </item>
+    <!-- Subtle border -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="1dp" android:color="@color/pg_outline" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+</layer-list>
